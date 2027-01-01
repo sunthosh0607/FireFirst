@@ -1,0 +1,98 @@
+[2026-12-31 10:15:12] [Research Agent] [STARTED] Research task started
+[2026-12-31 10:15:12] [Research Agent] [COMPLETED] Research task completed
+[2026-12-31 10:15:12] [Analysis Agent] [STARTED] Analysis task started
+[2026-12-31 10:16:20] [Manager Agent] [STARTED] Task: benefits of vechiles
+[2026-12-31 10:16:20] [Research Agent] [STARTED] 
+[2026-12-31 10:16:33] [Research Agent] [COMPLETED] 
+[2026-12-31 10:16:33] [Analysis Agent] [STARTED] 
+[2026-12-31 10:16:58] [Analysis Agent] [COMPLETED] 
+[2026-12-31 10:16:58] [Verification Agent] [STARTED] 
+[2026-12-31 10:17:28] [Verification Agent] [COMPLETED] 
+[2026-12-31 10:17:28] [Report Agent] [STARTED] 
+[2026-12-31 10:18:15] [Report Agent] [COMPLETED] 
+[2026-12-31 10:18:15] [Manager Agent] [COMPLETED] Workflow successful
+[2026-12-31 11:40:25] [Manager Agent] [STARTED] Task: uses of ai
+[2026-12-31 11:40:26] [Research Agent] [STARTED] 
+[2026-12-31 11:40:49] [Research Agent] [COMPLETED] 
+[2026-12-31 11:40:49] [Analysis Agent] [STARTED] 
+[2026-12-31 11:41:14] [Analysis Agent] [COMPLETED] 
+[2026-12-31 11:41:14] [Verification Agent] [STARTED] 
+[2026-12-31 11:41:44] [Verification Agent] [COMPLETED] 
+[2026-12-31 11:41:44] [Report Agent] [STARTED] 
+[2026-12-31 11:42:39] [Report Agent] [COMPLETED] 
+[2026-12-31 11:42:39] [Manager Agent] [COMPLETED] Workflow successful
+[2026-12-31 11:45:27] [Manager Agent] [STARTED] Task: 5 platform that affected by ai
+[2026-12-31 11:45:27] [Research Agent] [STARTED] 
+[2026-12-31 11:45:43] [Research Agent] [COMPLETED] 
+[2026-12-31 11:45:43] [Analysis Agent] [STARTED] 
+[2026-12-31 11:46:09] [Analysis Agent] [COMPLETED] 
+[2026-12-31 11:46:09] [Verification Agent] [STARTED] 
+[2026-12-31 11:46:39] [Verification Agent] [COMPLETED] 
+[2026-12-31 11:46:39] [Report Agent] [STARTED] 
+[2026-12-31 11:47:46] [Report Agent] [COMPLETED] 
+[2026-12-31 11:47:46] [Manager Agent] [COMPLETED] Workflow successful
+[2026-12-31 11:50:40] [Manager Agent] [STARTED] Task: explain about ai in 100 words
+[2026-12-31 11:50:40] [Research Agent] [STARTED] 
+[2026-12-31 11:50:45] [Research Agent] [COMPLETED] 
+[2026-12-31 11:50:45] [Analysis Agent] [STARTED] 
+[2026-12-31 11:51:04] [Analysis Agent] [COMPLETED] 
+[2026-12-31 11:51:04] [Verification Agent] [STARTED] 
+[2026-12-31 11:51:32] [Verification Agent] [COMPLETED] 
+[2026-12-31 11:51:32] [Report Agent] [STARTED] 
+[2026-12-31 11:51:32] [Manager Agent] [ERROR] generate_report() missing 1 required positional argument: 'verification_data'
+[2026-12-31 11:54:07] [Manager Agent] [STARTED] Task: explain about ai in 30 words
+[2026-12-31 11:54:07] [Research Agent] [STARTED] 
+[2026-12-31 11:54:10] [Research Agent] [COMPLETED] 
+[2026-12-31 11:54:10] [Analysis Agent] [STARTED] 
+[2026-12-31 11:54:28] [Analysis Agent] [COMPLETED] 
+[2026-12-31 11:54:28] [Verification Agent] [STARTED] 
+[2026-12-31 11:54:46] [Verification Agent] [COMPLETED] 
+[2026-12-31 11:54:46] [Report Agent] [STARTED] 
+[2026-12-31 11:54:46] [Manager Agent] [ERROR] generate_report() missing 1 required positional argument: 'verification_data'
+[2026-12-31 12:02:26] [Manager Agent] [STARTED] Task: tell about car in 100 words
+[2026-12-31 12:02:26] [Research Agent] [STARTED] 
+[2026-12-31 12:02:33] [Research Agent] [COMPLETED] 
+[2026-12-31 12:02:33] [Analysis Agent] [STARTED] 
+[2026-12-31 12:02:54] [Analysis Agent] [COMPLETED] 
+[2026-12-31 12:02:54] [Verification Agent] [STARTED] 
+[2026-12-31 12:03:21] [Verification Agent] [COMPLETED] 
+[2026-12-31 12:03:21] [Report Agent] [STARTED] 
+[2026-12-31 12:04:20] [Report Agent] [COMPLETED] 
+[2026-12-31 12:04:20] [Manager Agent] [COMPLETED] All agents completed successfully.
+[2026-12-31 12:08:28] [Manager Agent] [STARTED] Task: about car in 50 words
+[2026-12-31 12:08:28] [Research Agent] [STARTED] 
+[2026-12-31 12:08:30] [Research Agent] [COMPLETED] 
+[2026-12-31 12:08:30] [Analysis Agent] [STARTED] 
+[2026-12-31 12:08:52] [Analysis Agent] [COMPLETED] 
+[2026-12-31 12:08:52] [Verification Agent] [STARTED] 
+[2026-12-31 12:09:21] [Verification Agent] [COMPLETED] 
+[2026-12-31 12:09:21] [Report Agent] [STARTED] 
+[2026-12-31 12:10:28] [Report Agent] [COMPLETED] 
+[2026-12-31 12:10:28] [Manager Agent] [COMPLETED] All agents completed successfully.
+[2026-12-31 12:18:52] [Manager Agent] [STARTED] Task: tell about future of ai
+[2026-12-31 12:18:52] [Research Agent] [STARTED] 
+[2026-12-31 12:18:55] [Manager Agent] [ERROR] Web search failed: No results found.
+[2026-12-31 12:27:39] [Manager Agent] [STARTED] Task: Future of Artificial Intelligence
+[2026-12-31 12:27:39] [Research Agent] [STARTED] 
+[2026-12-31 12:28:39] [Research Agent] [COMPLETED] Time: 59.48 seconds
+[2026-12-31 12:28:39] [Analysis Agent] [STARTED] 
+[2026-12-31 12:29:51] [Analysis Agent] [COMPLETED] Time: 71.69 seconds
+[2026-12-31 12:29:51] [Verification Agent] [STARTED] 
+[2026-12-31 12:31:13] [Verification Agent] [COMPLETED] Time: 82.75 seconds
+[2026-12-31 12:31:13] [Report Agent] [STARTED] 
+[2026-12-31 12:35:41] [Manager Agent] [STARTED] Task: tell about ai and ai agent
+[2026-12-31 12:35:41] [Research Agent] [STARTED] 
+[2026-12-31 12:36:21] [Research Agent] [COMPLETED] Time: 40.78 seconds
+[2026-12-31 12:36:21] [Analysis Agent] [STARTED] 
+[2026-12-31 12:37:28] [Analysis Agent] [COMPLETED] Time: 66.86 seconds
+[2026-12-31 12:37:28] [Verification Agent] [STARTED] 
+[2026-12-31 12:39:23] [Manager Agent] [STARTED] Task: tell about ai and ai agent
+[2026-12-31 12:39:23] [Research Agent] [STARTED] 
+[2026-12-31 12:39:46] [Research Agent] [COMPLETED] Time: 22.30 seconds
+[2026-12-31 12:39:46] [Analysis Agent] [STARTED] 
+[2026-12-31 12:40:44] [Analysis Agent] [COMPLETED] Time: 58.75 seconds
+[2026-12-31 12:40:44] [Verification Agent] [STARTED] 
+[2026-12-31 12:41:44] [Verification Agent] [COMPLETED] Time: 60.16 seconds
+[2026-12-31 12:41:44] [Report Agent] [STARTED] 
+[2026-12-31 12:43:21] [Report Agent] [COMPLETED] Time: 97.01 seconds
+[2026-12-31 12:43:21] [Manager Agent] [COMPLETED] Total execution time: 238.24 seconds
