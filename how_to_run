@@ -1,0 +1,6 @@
+ cd .\FireFirst
+ .\venv\Scripts\Activate.ps1
+ python main.py
+
+ if ollama not works 
+ollama list
